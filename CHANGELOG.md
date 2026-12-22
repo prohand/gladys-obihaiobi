@@ -6,6 +6,10 @@ All notable changes to this integration are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-22
+
+- Maintenance release, no functional change.
+
 ## [0.1.1] - 2026-11-23
 
 ### Added
